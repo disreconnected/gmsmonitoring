@@ -1,0 +1,11 @@
+# Copy to stormshield_monitor.ini and fill in credentials (do not commit secrets).
+[stormshield]
+host = 10.5.1.1
+user = 
+password = 
+interface = cbn
+# 16-digit code from Configuration > Administrators > Ticket management
+privacy_code =
+host_max = 15
+poll_interval = 2
+ssl_verify = false
